@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Financeiro PRO</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- biblioteca de gráfico -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>📊 Dashboard Financeiro</h1>
+
+<input type="month" id="filtroMes">
+
+<div class="cards">
+  <div class="card receita">
+    <h3>Receita</h3>
+    <p id="receita">R$ 0</p>
+  </div>
+
+  <div class="card despesa">
+    <h3>Despesas</h3>
+    <p id="despesa">R$ 0</p>
+  </div>
+
+  <div class="card lucro">
+    <h3>Lucro</h3>
+    <p id="lucro">R$ 0</p>
+  </div>
+</div>
+
+<canvas id="grafico"></canvas>
+
+<form id="form">
+  <input type="date" id="data" required>
+  <input type="text" id="descricao" placeholder="Descrição" required>
+  
+  <select id="tipo">
+    <option value="entrada">Entrada</option>
+    <option value="saida">Saída</option>
+  </select>
+
+  <input type="number" id="valor" placeholder="Valor" required>
+  
+  <button type="submit">Adicionar</button>
+</form>
+
+<ul id="lista"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
